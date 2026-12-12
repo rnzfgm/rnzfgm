@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1248 288" width="1248" height="288" role="img" aria-labelledby="title desc">
+<title id="title">rnzfgm · C++ / Embedded C / Agents</title>
+<desc id="desc">A cyan oscilloscope trace with a moving time cursor on a deep blue grid.</desc>
+<style>
+  @keyframes trace {0%,100%{transform:translateX(0)} 50%{transform:translateX(-26px)}}
+  @keyframes trail {0%,100%{transform:translateX(-10px)} 50%{transform:translateX(10px)}}
+  @keyframes sweep {from{transform:translateX(-420px)}to{transform:translateX(480px)}}
+  @media (prefers-reduced-motion:no-preference){
+    #signal{animation:trace 6s ease-in-out infinite}
+    #echo{animation:trail 6s ease-in-out infinite}
+    #cursor{animation:sweep 6s linear -2.8s infinite}
+  }
+</style>
+<defs>
+  <clipPath id="screen"><rect width="1248" height="288" rx="22"/></clipPath>
+  <linearGradient id="base" x2="1" y2=".6"><stop stop-color="#07162c"/><stop offset="1" stop-color="#081932"/></linearGradient>
+  <radialGradient id="bloom"><stop stop-color="#065881" stop-opacity=".53"/><stop offset="1" stop-color="#0a2755" stop-opacity="0"/></radialGradient>
+  <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".17" stop-color="white"/><stop offset=".92" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>
+  <mask id="scope"><rect x="485" y="0" width="763" height="288" fill="url(#fade)"/></mask>
+  <pattern id="grid" x="46" y="44" width="50" height="50" patternUnits="userSpaceOnUse">
+    <path d="M0 50V0H50" fill="none" stroke="#60a6ec" stroke-opacity=".35" stroke-width="1.6"/>
+    <path d="M1 0H5M0 1V5M45 0H50M0 45V50" stroke="#62bafb" stroke-opacity=".35" stroke-width="2"/>
+    <path d="M10 10h1m9 0h1m9 0h1m9 0h1M10 20h1m9 0h1m9 0h1m9 0h1M10 30h1m9 0h1m9 0h1m9 0h1M10 40h1m9 0h1m9 0h1m9 0h1" stroke="#63caff" stroke-opacity=".22" stroke-width="1.5"/>
+  </pattern>
+  <linearGradient id="phosphor"><stop stop-color="#008afa"/><stop offset=".42" stop-color="#13eaff"/><stop offset=".59" stop-color="#75ffe8"/><stop offset="1" stop-color="#019dfc"/></linearGradient>
+  <linearGradient id="scan"><stop stop-color="#4bf8ea" stop-opacity="0"/><stop offset="1" stop-color="#4bf8ea" stop-opacity=".12"/></linearGradient>
+  <path id="wave" d="M430 146.2C434 147.6 438 148.7 442 148.9C446 149.2 450 148.6 454 147.4C458 146.2 462 144.5 466 142.9C470 141.3 474 139.9 478 139.3C482 138.7 486 138.9 490 139.8C494 140.7 498 142.3 502 143.9C506 145.5 510 147.1 514 148.1C518 149 522 149.4 526 148.9C530 148.4 534 147.2 538 145.7C542 144.2 546 142.4 550 140.9C554 139.4 558 138.3 562 137.9C566 137.5 570 137.9 574 139.1C578 140.2 582 142.3 586 144.8C590 147.3 594 150.2 598 152.7C602 155.1 606 157 610 157.3C614 157.5 618 156.1 622 152.8C626 149.5 630 144.3 634 138.7C638 133.1 642 127.2 646 123.3C650 119.3 654 117.4 658 118.5C662 119.7 666 124 670 130.2C674 136.4 678 144.5 682 151.8C686 159.2 690 165.8 694 169.6C698 173.5 702 174.7 706 172.8C710 170.9 714 166 718 159.1C722 152.1 726 143.3 730 134.6C734 125.9 738 117.4 742 111.8C746 106.3 750 103.7 754 106.1C758 108.5 762 115.9 766 127.3C770 138.8 774 154.1 778 168.5C782 182.9 786 196.1 790 202.1C794 208.1 798 206.5 802 195.8C806 185.2 810 165.4 814 142.8C818 120.3 822 95.4 826 78.8C830 62.2 834 54.5 838 60.8C842 67.1 846 87.5 850 114.9C854 142.3 858 176.2 862 201.9C866 227.6 870 244.3 874 244C878 243.7 882 226.2 886 198.6C890 171 894 134.1 898 103.9C902 73.7 906 51 910 45.4C914 39.8 918 51.3 922 74C926 96.7 930 129.8 934 158.9C938 188 942 212.4 946 223C950 233.6 954 230.4 958 216.8C962 203.2 966 179.7 970 156.6C974 133.6 978 111.5 982 98C986 84.5 990 79.5 994 82.9C998 86.3 1002 97.8 1006 111.8C1010 125.7 1014 142 1018 155.1C1022 168.2 1026 178.1 1030 182.8C1034 187.4 1038 187 1042 182.5C1046 178 1050 169.6 1054 159.9C1058 150.3 1062 139.4 1066 130.3C1070 121.1 1074 113.8 1078 110.2C1082 106.6 1086 106.8 1090 110.6C1094 114.5 1098 121.9 1102 130.4C1106 139 1110 148.5 1114 156C1118 163.5 1122 168.8 1126 170.7C1130 172.5 1134 170.9 1138 167.2C1142 163.4 1146 157.5 1150 151.9C1154 146.3 1158 141 1162 137.5C1166 133.9 1170 132.1 1174 131.9C1178 131.8 1182 133.1 1186 135.2C1190 137.2 1194 139.8 1198 142.1C1202 144.5 1206 146.6 1210 148C1214 149.3 1218 150 1222 149.9C1226 149.8 1230 149 1234 147.7C1238 146.4 1242 144.6 1246 143.1C1250 141.5 1254 140.1 1258 139.4C1262 138.7 1266 138.8 1270 139.5C1274 140.2 1278 141.7 1282 143.3C1286 144.9 1290 146.6 1294 147.7C1298 148.8 1302 149.2 1306 148.9"/>
+</defs>
+<g clip-path="url(#screen)">
+  <rect width="1248" height="288" fill="url(#base)"/>
+  <ellipse cx="897" cy="144" rx="490" ry="277" fill="url(#bloom)"/>
+  <g mask="url(#scope)">
+    <rect width="1248" height="288" fill="url(#grid)"/>
+    <path stroke="#5abffa" stroke-opacity=".47" d="M470 144H1248M896 0V288M506 140v8M516 140v8M526 140v8M536 140v8M546 140v8M556 140v8M566 140v8M576 140v8M586 140v8M596 140v8M606 140v8M616 140v8M626 140v8M636 140v8M646 140v8M656 140v8M666 140v8M676 140v8M686 140v8M696 140v8M706 140v8M716 140v8M726 140v8M736 140v8M746 140v8M756 140v8M766 140v8M776 140v8M786 140v8M796 140v8M806 140v8M816 140v8M826 140v8M836 140v8M846 140v8M856 140v8M866 140v8M876 140v8M886 140v8M896 140v8M906 140v8M916 140v8M926 140v8M936 140v8M946 140v8M956 140v8M966 140v8M976 140v8M986 140v8M996 140v8M1006 140v8M1016 140v8M1026 140v8M1036 140v8M1046 140v8M1056 140v8M1066 140v8M1076 140v8M1086 140v8M1096 140v8M1106 140v8M1116 140v8M1126 140v8M1136 140v8M1146 140v8M1156 140v8M1166 140v8M1176 140v8M1186 140v8M1196 140v8M1206 140v8M892 24h8M892 34h8M892 44h8M892 54h8M892 64h8M892 74h8M892 84h8M892 94h8M892 104h8M892 114h8M892 124h8M892 134h8M892 144h8M892 154h8M892 164h8M892 174h8M892 184h8M892 194h8M892 204h8M892 214h8M892 224h8M892 234h8M892 244h8M892 254h8M892 264h8"/>
+    <g id="cursor" >
+      <rect x="782" width="114" height="288" fill="url(#scan)"/>
+      <path d="M896 23V265" stroke="#78ffeb" stroke-width="1.5" stroke-dasharray="4 6" opacity=".62"/>
+      <path d="M888 12h16l-8 10zM888 276h16l-8-10z" fill="#89fff4"/>
+    </g>
+    <g fill="none" stroke-linejoin="round">
+      <g transform="translate(0 144) scale(1 -.66) translate(0 -144)">
+        <g id="echo" ><use xlink:href="#wave" stroke="#2496ff" stroke-width="3.2" opacity=".62"/></g>
+      </g>
+      <g id="signal" >
+        <use xlink:href="#wave" stroke="#02e6ff" stroke-width="24" opacity=".04"/>
+        <use xlink:href="#wave" stroke="#02e6ff" stroke-width="14" opacity=".08"/>
+        <use xlink:href="#wave" stroke="#02e6ff" stroke-width="8" opacity=".16"/>
+        <use xlink:href="#wave" stroke="url(#phosphor)" stroke-width="4.5"/>
+      </g>
+    </g>
+  </g>
+  <g font-family="Consolas, 'Liberation Mono', monospace">
+    <text x="59" y="154" font-size="117" font-weight="bold" fill="#ecf8ff" letter-spacing="-5">rnzfgm<tspan fill="#45f7e3" font-size="89" dx="10" dy="-9">_</tspan></text>
+    <text x="67" y="221" fill="#bed8f3" font-size="27" letter-spacing="0">C++ <tspan fill="#41e7dc">/</tspan> Embedded C <tspan fill="#41e7dc">/</tspan> Agents</text>
+  </g>
+</g>
+</svg>
